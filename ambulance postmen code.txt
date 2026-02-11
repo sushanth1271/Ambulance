@@ -1,0 +1,22 @@
+{
+    "message": "Video uploaded successfully",
+    "filename": "1743415504522-WhatsApp Video 2025-03-28 at 23.28.10_2f8c60b1.mp4",
+    "url": "http://localhost:5000/videos/1743415504522-WhatsApp Video 2025-03-28 at 23.28.10_2f8c60b1.mp4"
+}
+
+✅ Scripts for Single React App Setup
+In root package.json, just use:
+
+"scripts": {
+  "dev": "concurrently \"npm:backend\" \"npm:frontend\"",
+  "backend": "cd webrtc-backend && node server.js",
+  "frontend": "cd react-frontend && npm run dev"
+}
+ 
+
+
+
+data science 
+Jigar Parmar
+8:24 PM
+https://drive.google.com/file/d/1HVZUqllk4nGf_6GPE8lZjbpqy9W1c4Sb/view?usp=sharing
