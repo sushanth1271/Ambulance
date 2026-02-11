@@ -3,47 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ambulance Emergency Management System</title>
 
-<style>
-body {
-  font-family: Arial, sans-serif;
-  line-height: 1.7;
-  margin: 30px;
-  background: #f8f9fb;
-  color: #222;
-}
-h1, h2, h3 {
-  color: #c62828;
-}
-code {
-  background: #eee;
-  padding: 4px 8px;
-  border-radius: 6px;
-}
-pre {
-  background: #111;
-  color: #0f0;
-  padding: 15px;
-  border-radius: 8px;
-  overflow-x: auto;
-}
-.badges img {
-  margin: 5px;
-}
-.container {
-  max-width: 1000px;
-  margin: auto;
-  background: white;
-  padding: 25px;
-  border-radius: 10px;
-  box-shadow: 0 0 12px rgba(0,0,0,0.08);
-}
-</style>
-</head>
-
-<body>
-<div class="container">
 
 <h1>🚑 Ambulance Emergency Management System</h1>
 <h3>React + WebRTC + Node.js + MongoDB</h3>
