@@ -157,82 +157,15 @@ PORT=5000
 
 <h2>📸 Project Screenshots</h2>
 
-<div class="slider">
-  <div class="slides">
-    <img src="image1.jpg" class="slide active">
-    <img src="image2.jpg" class="slide">
-    <img src="image3.jpg" class="slide">
-    <img src="image4.jpg" class="slide">
-  </div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin-top: 15px;">
 
-  <button class="prev" onclick="changeSlide(-1)">❮</button>
-  <button class="next" onclick="changeSlide(1)">❯</button>
+  <img src="image1.png" style="width: 100%; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.15);" alt="Project Screenshot 1">
+  <img src="image2.png" style="width: 100%; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.15);" alt="Project Screenshot 2">
+  <img src="image3.png" style="width: 100%; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.15);" alt="Project Screenshot 3">
+  <img src="image4.png" style="width: 100%; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.15);" alt="Project Screenshot 4">
+  <img src="image4.png" style="width: 100%; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.15);" alt="Project Screenshot 5">
+
 </div>
-
-<style>
-.slider {
-  position: relative;
-  max-width: 850px;
-  margin: 20px auto;
-  overflow: hidden;
-  border-radius: 12px;
-  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
-}
-
-.slides img {
-  width: 100%;
-  display: none;
-  transition: opacity 0.5s ease-in-out;
-}
-
-.slides img.active {
-  display: block;
-}
-
-.prev, .next {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  background: rgba(0,0,0,0.6);
-  color: white;
-  border: none;
-  padding: 12px 16px;
-  cursor: pointer;
-  border-radius: 50%;
-  font-size: 18px;
-}
-
-.prev { left: 10px; }
-.next { right: 10px; }
-
-.prev:hover, .next:hover {
-  background: black;
-}
-</style>
-
-<script>
-let slideIndex = 0;
-const slides = document.querySelectorAll(".slide");
-
-function showSlide(index) {
-  slides.forEach(slide => slide.classList.remove("active"));
-  slides[index].classList.add("active");
-}
-
-function changeSlide(n) {
-  slideIndex += n;
-  if (slideIndex >= slides.length) slideIndex = 0;
-  if (slideIndex < 0) slideIndex = slides.length - 1;
-  showSlide(slideIndex);
-}
-
-setInterval(() => {
-  changeSlide(1);
-}, 4000);
-
-showSlide(slideIndex);
-</script>
-
 
 <h2>🚀 Future Enhancements</h2>
 
